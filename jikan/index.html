@@ -142,6 +142,24 @@ em{font-style:normal;color:var(--green);font-weight:700}
 .calc small{font-size:12.5px;color:var(--mut)}
 @media (max-width:760px){.sum .x{width:100%;text-align:center}.sum > div{flex:1}.pre{margin-left:0}}
 
+/* たとえば・業種別 */
+.tasks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 22px;counter-reset:t}
+.tasks li{counter-increment:t;display:flex;gap:10px;align-items:baseline;border-bottom:1px solid var(--line);padding:9px 2px;font-size:clamp(14px,1.7vw,16.5px);line-height:1.55}
+.tasks li::before{content:counter(t,decimal-leading-zero);font-family:var(--fm);font-weight:800;color:var(--green);flex:none}
+.note{font-size:13px;color:var(--mut)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{font:inherit;font-size:14px;font-weight:700;color:var(--ink2);background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:8px 15px;cursor:pointer}
+.tabs button:hover{border-color:var(--green)}
+.tabs button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--paper)}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px 22px;display:flex;flex-direction:column;gap:10px}
+.panel h3{color:var(--green)}
+.panel ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 26px}
+.panel li{border-bottom:1px dashed var(--line);padding:9px 0 9px 1.3em;position:relative;font-size:clamp(14.5px,1.8vw,17px);line-height:1.55}
+.panel li::before{content:"";position:absolute;left:.2em;top:1.05em;width:.5em;height:.5em;border-radius:50%;background:var(--green)}
+.panel .cap{font-size:13.5px;color:var(--ink2)}
+@media (max-width:760px){.tasks,.panel ul{grid-template-columns:1fr}}
+@media (min-width:761px) and (max-width:960px){.tasks{grid-template-columns:repeat(2,1fr)}}
+
 /* 締め */
 .close h2 .q{color:var(--green)}
 .cta{display:flex;flex-wrap:wrap;gap:10px}
@@ -265,10 +283,47 @@ em{font-style:normal;color:var(--green);font-weight:700}
   </div>
 </section>
 
+<!-- 4b たとえば15個 -->
+<section class="slide" id="s4b">
+  <div class="in">
+    <p class="no">04 ｜ たとえば</p>
+    <h2>どの業種でも、<br>よく渡される<span class="mark">15の仕事</span>。</h2>
+    <ol class="tasks">
+      <li>毎朝の報告（予定・未返信・期限を1画面で）</li>
+      <li>メールの返事の下書き</li>
+      <li>請求書・見積書づくり</li>
+      <li>領収書・経費の整理</li>
+      <li>予約メールをカレンダーへ</li>
+      <li>打ち合わせの記録と、やること表</li>
+      <li>話した内容を、日報や顧客メモに</li>
+      <li>提案書・スライドの骨組み</li>
+      <li>SNSの下書きと予約</li>
+      <li>LINE配信の文面</li>
+      <li>顧客リスト・名刺の整理</li>
+      <li>申請・更新・支払いの期限の見張り</li>
+      <li>補助金・法改正・相場の調べもの</li>
+      <li>社内マニュアル・よくある質問集</li>
+      <li>会社の知識をためるノート</li>
+    </ol>
+    <p class="lead">AIがやるのは<em>下書きと整理まで</em>。送る・決めるのは、社長です。</p>
+  </div>
+</section>
+
+<!-- 4c 業種別 -->
+<section class="slide alt" id="s4c">
+  <div class="in">
+    <p class="no">05 ｜ あなたの業種なら</p>
+    <h2>経営者の方々から聞いた<br>「手放したい仕事」です。</h2>
+    <div class="tabs" id="tabs" aria-label="業種を選ぶ"></div>
+    <div class="panel" id="panel" aria-live="polite"></div>
+    <p class="note">※ 実際にお話を聞いた中で出てきた仕事を、業種ごとに並べています。できるかどうかは、いまの仕事のやり方を見てから一緒に確かめます。</p>
+  </div>
+</section>
+
 <!-- 5 1日の変化 -->
 <section class="slide" id="s5">
   <div class="in">
-    <p class="no">04 ｜ 1日が、こう変わる</p>
+    <p class="no">06 ｜ 1日が、こう変わる</p>
     <h2>作業をAIに渡すと、<br><span class="mark">「空白の時間」</span>が生まれます。</h2>
     <div class="day" role="img" aria-label="いまの1日は現場・事務・連絡・資料で埋まっている。AIと一緒の1日では、事務・連絡・資料の一部をAIが引き受け、空いた時間が生まれる。">
       <div class="row">
@@ -297,7 +352,7 @@ em{font-style:normal;color:var(--green);font-weight:700}
 <!-- 5b 時間の値段 -->
 <section class="slide alt" id="s5b">
   <div class="in">
-    <p class="no">05 ｜ 時間の値段</p>
+    <p class="no">07 ｜ 時間の値段</p>
     <h2>1日2時間を、<br>1年で数えてみると。</h2>
     <div class="sum">
       <div><span class="k">1日</span><span class="v">2<small>時間</small></span></div>
@@ -325,7 +380,7 @@ em{font-style:normal;color:var(--green);font-weight:700}
 <!-- 6 問い -->
 <section class="slide ask" id="s6">
   <div class="in ask">
-    <p class="no">06 ｜ 問い</p>
+    <p class="no">08 ｜ 問い</p>
     <h2>この720時間が手に入ったら、<br>何をしたいですか？</h2>
     <p class="lead">時間は、使い道を決めていないと<span class="mark">また作業で埋まります</span>。<br>気になるものを選んでみてください（いくつでも）。</p>
     <div class="choices" id="choices">
@@ -340,7 +395,7 @@ em{font-style:normal;color:var(--green);font-weight:700}
 <!-- 7 書いてみる -->
 <section class="slide alt" id="s7">
   <div class="in">
-    <p class="no">07 ｜ あなたの答え</p>
+    <p class="no">09 ｜ あなたの答え</p>
     <h2>1日2時間あったら、<br>最初の1週間で何をしますか？</h2>
     <div class="answer">
       <label for="ans1">空いた2時間で、いちばん最初にやりたいこと</label>
@@ -356,7 +411,7 @@ em{font-style:normal;color:var(--green);font-weight:700}
 <!-- 8 始め方 -->
 <section class="slide" id="s8">
   <div class="in">
-    <p class="no">08 ｜ 始め方</p>
+    <p class="no">10 ｜ 始め方</p>
     <h2>まずは3つだけ。</h2>
     <div class="steps">
       <div class="step"><span class="n">1</span><h3>仕事を書き出す</h3><p>1週間の仕事をぜんぶ並べて、「自分にしかできない」「人に任せる」「AIに任せる」「やめる」に仕分けます。</p></div>
@@ -369,7 +424,7 @@ em{font-style:normal;color:var(--green);font-weight:700}
 <!-- 9 締め -->
 <section class="slide alt close" id="s9">
   <div class="in">
-    <p class="no">09 ｜ さいごに</p>
+    <p class="no">11 ｜ さいごに</p>
     <h2>AIは、時間をつくる道具です。<br><span class="q">何に使うかを決めるのは、社長です。</span></h2>
     <p class="lead">「何を任せられるか」の仕分けから、一緒にやります。<br>まずは30分、あなたの1週間の仕事を見せてください。</p>
     <div class="cta">
@@ -394,6 +449,7 @@ em{font-style:normal;color:var(--green);font-weight:700}
   function go(i){i=Math.max(0,Math.min(slides.length-1,i));slides[i].scrollIntoView({behavior:'smooth'});}
   document.addEventListener('keydown',function(e){
     if(/TEXTAREA|INPUT/.test(document.activeElement.tagName))return;
+    if(e.key===' '&&document.activeElement.tagName==='BUTTON')return;
     if(['ArrowRight','ArrowDown','PageDown',' '].indexOf(e.key)>-1){e.preventDefault();go(cur+1);}
     else if(['ArrowLeft','ArrowUp','PageUp'].indexOf(e.key)>-1){e.preventDefault();go(cur-1);}
     else if(e.key==='Home'){e.preventDefault();go(0);}else if(e.key==='End'){e.preventDefault();go(slides.length-1);}
@@ -409,6 +465,31 @@ em{font-style:normal;color:var(--green);font-weight:700}
     if(load('c:'+b.dataset.k)==='1')b.setAttribute('aria-pressed','true');
     b.addEventListener('click',function(){var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on?'true':'false');save('c:'+b.dataset.k,on?'1':'0');});
   });
+  var GYO=[
+   ['shigyo','士業',['足りない書類の催促メールの下書き','申請・更新の期限表と「今週動くもの」','給与計算の前の勤怠チェック','ひな形から、顧問先ごとの規程・文案','法改正の要約から、顧問先へのお知らせ','相談メールを「急ぎ・いつもの・先生の判断」に仕分け','アンケートの集計から報告書の下書き','契約書とひな形の違いに印をつける'],'最後の判断は先生。AIは下準備までです。'],
+   ['hoken','保険・不動産',['面談の前の下準備を1枚に','面談のあとのお礼メールと、次回の要点','顧客・案件の管理表の更新','誕生日・満期・更新の連絡日の一覧','むずかしい制度の説明を、やさしく書き直す','物件の査定の前の1枚資料'],''],
+   ['salon','治療院・サロン',['施術の記録を、話して残す','口コミへの返信の下書き','店頭ポップ・チラシの文面','発信を毎日続ける仕組み（ネタ帳→下書き→本人が直す）','しばらく来ていないお客様への声かけ文','経理の科目の整理','イベントの告知から、お礼文まで'],''],
+   ['genba','建設・現場',['現場写真の整理から報告書','過去の見積から、見積書のたたき台','工程表の更新と、職人さん・お客様への連絡文','提出書類の期限の管理','紙の伝票・書類を読み取って表にする','夕方や休日にやっている事務を、日中に終わらせる'],''],
+   ['buppan','物販・EC',['商品ページの文面','仕入れ先・販売先の価格調べ','在庫表と売上表の突き合わせ','注文・問い合わせメールの一次返信','レビューの集計と改善点','輸入書類の読み取り','海外との取引メールの下書き'],''],
+   ['saiyo','採用・人材',['求人原稿の下書き（想いの聞き取りメモから）','応募者への返信と、面接日程の調整文','面接メモから評価表','外国人スタッフ向けの、やさしい日本語・母国語の説明','社員アンケートの集計から報告書','社長の仕事の「手放し表」'],''],
+   ['koshi','講師・コーチ',['研修の日程・会場・受講者への案内メール','研修後アンケートの集計から、主催者への報告書','教材・ワークシートの準備','セッションの記録から、次回の宿題メール','申込から当日までの流れ','講演の台本・スライドのたたき台','SNSの発信'],''],
+   ['seisaku','制作・広報',['ヒアリングの回答から制作指示書','修正依頼のやりとりを、1枚の修正表に','納品・請求・入金確認','メディアに出たあとの、問い合わせへの一次返信','イベントの告知・申込・お礼の流れ','取材の文字起こし'],'つくる仕事はそのまま。渡すのは、前後の事務だけです。'],
+   ['hoka','そのほか',['修理・施工の写真や動画を、お客様ごとに整理','部品・商品の在庫と価格調べ','宿泊予約のメールから、カレンダーと清掃の日程へ','手書きの書類の読み取り','毎朝の「今日やること」と、夕方の振り返り','動画の文字入れ','いくつもの事業に、時間をどう使ったかの見える化','紹介の記録（出した・もらった・お礼した）'],'']
+  ];
+  var tabs=document.getElementById('tabs'), panel=document.getElementById('panel');
+  function showGyo(k){
+    var g=GYO.filter(function(x){return x[0]===k;})[0]||GYO[0];
+    [].slice.call(tabs.children).forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===g[0]?'true':'false');});
+    panel.textContent='';
+    var h=document.createElement('h3');h.textContent=g[1];panel.appendChild(h);
+    var ul=document.createElement('ul');
+    g[2].forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li);});
+    panel.appendChild(ul);
+    if(g[3]){var c=document.createElement('p');c.className='cap';c.textContent=g[3];panel.appendChild(c);}
+    save('gyo',g[0]);
+  }
+  GYO.forEach(function(g){var b=document.createElement('button');b.type='button';b.dataset.k=g[0];b.textContent=g[1];b.addEventListener('click',function(){showGyo(g[0]);});tabs.appendChild(b);});
+  showGyo((location.hash.match(/gyo=([a-z]+)/)||[])[1]||load('gyo')||'shigyo');
   var rate=document.getElementById('rate'), out=document.getElementById('calcOut');
   function yen(n){return Math.round(n).toLocaleString('ja-JP');}
   function calc(){var r=parseFloat(rate.value);
