@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>嶋倉 史剛 先生へ｜成相 裕康</title>
+<meta name="description" content="あらやしき歯科医院 嶋倉史剛先生へ。先生の目標に合わせて、診療の外の仕事をAIの仕組みに渡す形をまとめました。">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="嶋倉 史剛 先生へ｜成相 裕康">
+<meta property="og:description" content="原因から診るように、時間の行き先から見ます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F3E8; --card:#FFFFFF; --line:#DCD6BF;
+  --ink:#1F3329; --ink2:#3E5548; --mut:#71806F;
+  --green:#2F5D46; --greend:#1D3A2C; --cream:#F1EAD3;
+  --accent:#2F5D46;
+  --ff:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;
+  --fm:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#12201A; --card:#1A2C24; --line:#2E4438;
+    --ink:#EDF3EC; --ink2:#C8D6C9; --mut:#8FA192;
+    --green:#7FD1A8; --greend:#0E1913; --cream:#20302A;
+    --accent:#7FD1A8;
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink); font-family:var(--ff);
+  font-size:16px; line-height:1.7; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:640px;margin:0 auto;padding:28px 20px 56px}
+a{color:var(--green)}
+h1,h2,h3{font-family:var(--fm); color:var(--ink); line-height:1.5; letter-spacing:.02em}
+p{margin:0 0 1em}
+
+/* ---- ヘッダー（名刺の続き） ---- */
+.card-head{text-align:center; padding-top:8px}
+.photo{width:120px;height:120px;border-radius:50%;object-fit:cover;
+  border:3px solid var(--card); box-shadow:0 0 0 3px var(--green); margin:0 auto 16px; display:block}
+.chapter{font-size:13px; letter-spacing:.14em; color:var(--mut); margin-bottom:6px}
+.category{display:inline-block; background:var(--cream); color:var(--green);
+  border:1px solid var(--line); border-radius:999px; padding:6px 16px; font-size:13.5px;
+  font-weight:700; letter-spacing:.04em; margin-bottom:14px}
+.name{font-size:26px; font-weight:700; margin:0 0 4px}
+.kana{font-size:13.5px; color:var(--mut); margin-bottom:14px}
+.tagline{font-size:16.5px; color:var(--ink2); font-weight:600}
+
+/* ---- セクション共通 ---- */
+section{margin-top:36px}
+.sec-title{display:flex; align-items:center; gap:10px; font-size:13px; letter-spacing:.18em;
+  color:var(--green); font-weight:700; margin-bottom:14px}
+.sec-title::after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* ---- 引用カード（紹介のお願い） ---- */
+.ask-card{background:var(--card); border:1px solid var(--line); border-left:4px solid var(--green);
+  border-radius:10px; padding:22px 20px; font-size:16.5px; line-height:1.8; color:var(--ink)}
+
+/* ---- 番号リスト ---- */
+.numlist{list-style:none; margin:0; padding:0; counter-reset:n}
+.numlist li{counter-increment:n; display:grid; grid-template-columns:28px 1fr; gap:10px;
+  padding:12px 0; border-bottom:1px solid var(--line); font-size:15.5px; color:var(--ink2)}
+.numlist li:last-child{border-bottom:none}
+.numlist li::before{content:counter(n); font-family:var(--fm); font-weight:700; color:var(--green); font-size:16px}
+.note{font-size:13.5px; color:var(--mut); margin-top:12px}
+
+/* ---- CTA ---- */
+.cta-box{text-align:center; background:var(--cream); border:1px solid var(--line);
+  border-radius:14px; padding:26px 18px; margin-top:14px}
+.cta-btn{display:inline-block; background:var(--green); color:#FFFFFF !important; text-decoration:none;
+  font-weight:700; font-size:17px; letter-spacing:.03em; padding:16px 30px; border-radius:999px;
+  box-shadow:0 8px 20px rgba(47,93,70,.28)}
+.cta-sub{font-size:13.5px; color:var(--mut); margin-top:14px; margin-bottom:0}
+
+/* ---- 紹介できる専門家（チップ） ---- */
+.give-intro{font-size:14.5px; color:var(--mut); margin-bottom:16px}
+.give-group{margin-bottom:16px}
+.give-field{font-size:14.5px; font-weight:700; color:var(--ink); margin-bottom:8px}
+.give-field .cnt{color:var(--mut); font-weight:400; font-size:13px}
+.chips{display:flex; flex-wrap:wrap; gap:8px}
+.chip{background:var(--card); border:1px solid var(--line); border-radius:999px;
+  padding:6px 13px; font-size:13.5px; color:var(--ink2)}
+
+/* ---- details ---- */
+details{background:var(--card); border:1px solid var(--line); border-radius:10px;
+  padding:16px 18px; margin-bottom:12px}
+details > summary{cursor:pointer; font-weight:700; font-size:15.5px; color:var(--ink); list-style:none;
+  display:flex; align-items:center; justify-content:space-between}
+details > summary::-webkit-details-marker{display:none}
+details > summary::after{content:"▾"; color:var(--green); font-size:13px; margin-left:8px}
+details[open] > summary::after{content:"▴"}
+.gains-block{margin-top:14px}
+.gains-block h4{font-size:12.5px; letter-spacing:.14em; color:var(--green); margin:0 0 8px; font-weight:700}
+.gains-block ul{margin:0 0 14px; padding-left:1.2em}
+.gains-block li{font-size:14.5px; color:var(--ink2); margin-bottom:6px; line-height:1.65}
+.bio-block{margin-top:6px}
+.bio-block dl{margin:0 0 14px}
+.bio-block dt{font-size:12px; color:var(--mut); letter-spacing:.06em; margin-top:10px}
+.bio-block dd{font-size:14.5px; color:var(--ink2); margin:2px 0 0; line-height:1.7}
+
+/* ---- フッター ---- */
+footer{margin-top:48px; padding-top:20px; border-top:1px solid var(--line);
+  font-size:12.5px; color:var(--mut); text-align:center; line-height:1.9}
+footer a{color:var(--mut)}
+
+/* ---- 一覧ページ用 ---- */
+.member-list{list-style:none; margin:0; padding:0; display:grid; gap:14px}
+.member-card{display:flex; align-items:center; gap:16px; background:var(--card);
+  border:1px solid var(--line); border-radius:12px; padding:16px; text-decoration:none}
+.member-card img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
+.member-card .mc-name{font-weight:700; color:var(--ink); font-size:16px; margin:0 0 2px}
+.member-card .mc-cat{font-size:13px; color:var(--green)}
+.goal-card{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 18px 8px; margin-bottom:14px}
+.goal-q{font-size:13px; color:var(--mut); letter-spacing:.04em; margin-bottom:4px}
+.goal-q strong{color:var(--green)}
+.goal-t{font-family:var(--fm); font-size:17px; font-weight:700; margin:0 0 10px; color:var(--ink)}
+.goal-card ul{margin:0 0 10px; padding-left:1.2em}
+.goal-card li{font-size:15px; color:var(--ink2); margin-bottom:6px}
+.quote{font-family:var(--fm); font-size:15.5px; color:var(--ink2); border-left:3px solid var(--line); padding:4px 0 4px 14px; margin:0 0 14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="card-head">
+    <img class="photo" src="../photo.jpg" alt="成相 裕康">
+    <div class="chapter">あらやしき歯科医院　嶋倉 史剛 先生へ</div>
+    <div class="category">社長を現場から解放する仕掛け人</div>
+    <h1 class="name">成相 裕康</h1>
+    <div class="kana">（なりあい ひろやす）</div>
+    <p class="tagline">先生の1to1ガイドを拝見して、先生の目標に合わせた「AIの使い方」をまとめました。</p>
+  </div>
+
+  <section>
+    <div class="sec-title">先生の言葉から</div>
+    <p class="quote">治療法を先に決めず、原因を診査・診断し、治療のゴールを共有してから手段を選ぶ。</p>
+    <p>ガイドの中で、いちばん心に残った言葉です。僕の仕事も同じ順番で進めます。<strong>道具を先に決めず、まず先生の時間がどこに使われているかを見て、ゴールを決めてから手段を選びます。</strong>AIは、その手段のひとつです。</p>
+  </section>
+
+  <section>
+    <div class="sec-title">先生の3つの目標に合わせると</div>
+
+    <div class="goal-card">
+      <div class="goal-q">目標：<strong>「ちゃんと噛める。」の価値を、必要としている患者さんに正しく知っていただく</strong></div>
+      <div class="goal-t">伝える仕事を、先生の言葉のまま下書きにします</div>
+      <ul>
+        <li>初回無料相談でよく聞かれる質問と先生の答えを、医院のホームページやSNSの原稿に</li>
+        <li>Podcastや講演でお話しされた内容を、読める記事のたたき台に</li>
+        <li>先生は確認して直すだけ。言葉の芯は先生のものから変えません</li>
+      </ul>
+    </div>
+
+    <div class="goal-card">
+      <div class="goal-q">目標：<strong>診療哲学を共有し、共に実践できる歯科医師を育てる</strong></div>
+      <div class="goal-t">講演・研修でお話しされたことを、教材として残します</div>
+      <ul>
+        <li>講演・研修・臨床指導の録音を文字にして、テーマ別に整理</li>
+        <li>「何が問題か」「なぜ起きているか」「何を目指すか」という先生の問いの立て方を、繰り返し使える資料に</li>
+        <li>次の講演の準備が、ゼロからではなく「前回の続き」から始められます</li>
+      </ul>
+    </div>
+
+    <div class="goal-card">
+      <div class="goal-q">目標：<strong>臨床で培った診断・治療計画の考え方を体系化し、次世代へ継承する</strong></div>
+      <div class="goal-t">先生の頭の中にある体系を、言葉の形にしていきます</div>
+      <ul>
+        <li>先生にお話しいただいたことを、AIが聞き手になって整理し、章立ての形に</li>
+        <li>書籍・論文・研修資料の下書きの、最初の一歩を軽くします</li>
+        <li>医療の判断や中身は、すべて先生のもの。こちらは「整える」役だけです</li>
+      </ul>
+    </div>
+
+    <p class="note">患者さんの個人情報を扱う仕事は、扱い方を先生と決めてから始めます。医療の判断にAIは使いません。</p>
+  </section>
+
+  <section>
+    <div class="sec-title">そのほか、診療の外で渡せる仕事</div>
+    <ol class="numlist"><li>問い合わせ・初回相談の予約への、最初の返信の下書き</li><li>講演の依頼・日程の調整のやりとり</li><li>請求書やメールの下書きなどの事務</li></ol>
+    <p class="note">いまお使いの道具があれば、それを活かす形で考えます。</p>
+  </section>
+
+  <section>
+    <div class="sec-title">なぜ僕が</div>
+    <p>僕も自費の院を経営する、現役の院長です。辻堂で整骨院を開業し、保険診療から自費の美容整体院へ転換して、14年目の今も現役で施術に立っています。</p>
+    <p>パソコンが苦手と言われていた僕が、請求書・SNS・LINE・記録を仕組みに渡して、事務作業を月40時間減らし、夏に10連休を取れました（売上は保てました）。すべて、自分で試してから人に渡しています。</p>
+    <p>片瀬と辻堂、すぐ近くです。体と姿勢を診る整体院と、噛み合わせを診る歯科。患者さんの悩みがつながる仕事をしている者同士としても、ご縁をいただけたら嬉しいです。</p>
+  </section>
+
+  <section>
+    <div class="sec-title">進め方</div>
+    <ol class="numlist"><li><span><strong>棚卸し：</strong>先生の1週間を一緒に書き出し、診療の外の時間がどこに使われているかを見える形にします</span></li><li><span><strong>仕分け：</strong>「やめていい仕事」「人や仕組みに渡せる仕事」「先生にしかできない仕事」に分けます</span></li><li><span><strong>仕組みにする：</strong>渡せる仕事をAIの仕組みにして、先生は確認するだけの形でお渡しします。設定はすべてこちらで行います</span></li></ol>
+  </section>
+
+  <section>
+    <div class="sec-title">続きのお話を</div>
+    <div class="ask-card">ご興味があれば、60分お話しさせてください（無料・Zoom）。先生の1週間を伺って、どこの時間を仕組みに渡せるかを一緒に見ます。売り込むための時間ではありません。</div>
+    <div class="cta-box">
+      <a class="cta-btn" href="https://timerex.net/s/tujido.rapport2019_afb5/5daf3edf" target="_blank" rel="noopener">時間の棚卸しを予約する（60分・無料）</a>
+      <p class="cta-sub">日程が合わない場合は、お知らせいただければ調整します</p>
+    </div>
+  </section>
+
+  <footer>
+    合同会社UP LINK　成相 裕康<br>
+    山本 忍さんからのご縁に感謝して<br>
+    更新日 2026-12-17<br>
+    このページは嶋倉先生のためにお作りしたものです（検索には出しません）
+  </footer>
+
+</div>
+</body>
+</html>
